@@ -25,8 +25,6 @@ Here are some ideas to get you started:
 
 - 👯 I’m looking to collaborate on **LLM-based Recommendation Systems / Generative AI Projects**
 
-- 🤝 I’m looking for help with **Scaling & evaluation of LLM recommenders (DPO, RLHF, offline metrics)**
-
 - 👨‍💻 All of my projects are available at [https://github.com/Normal-repo](https://github.com/Normal-repo)
 
 - 💬 Ask me about **LLMs, recommender system,DeepLearning ,MAchine Learnings,CNNs**
